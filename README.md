@@ -1,4 +1,5 @@
 # Conversational Analytics using NLP and Knowledge Graph Integration
+This project analyses chatbot conversations using NLP techniques and Wikidata knowledge graph integration to evaluate sentiment, topics, entities, and response accuracy.
 
 ## Approach
 
